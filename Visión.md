@@ -1,0 +1,1 @@
+Es seguir con nuestro emprendimiento  y llegar lo mas lejos que nos sea posible con el emprendimiento , logrando así ser reconocidos por mucha gente 
