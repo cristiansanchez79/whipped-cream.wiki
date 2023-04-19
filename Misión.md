@@ -1,0 +1,1 @@
+Es tener conseguir dinero con nuestro propio esfuerzo para así poder tener ahorros para nuestro futuro
