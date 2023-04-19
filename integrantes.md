@@ -1,3 +1,3 @@
-Angie Carolina Restrepo
-Ebelion Rios Gomez
-Cristian Dario Rojas Sanchez
+1. Angie Carolina Restrepo
+1. Ebelion Rios Gomez
+1. Cristian Dario Rojas Sanchez
