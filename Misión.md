@@ -1,1 +1,1 @@
-Es tener conseguir dinero con nuestro propio esfuerzo para así poder tener ahorros para nuestro futuro
+Es tener conseguir dinero con nuestro propio esfuerzo para así poder tener ahorros para nuestro futuro, dinero para nuevas oportunidades e implementos para este proyecto y nuestro mas proyectos a futuro, lograr ahorrar y conseguir nuestro dinero honradamente 
