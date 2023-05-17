@@ -1,0 +1,6 @@
+Consultar
+Ingresar
+Realizar pedidos
+Vender productor
+Promocionar productos
+Registrar usuarios
