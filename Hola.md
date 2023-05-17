@@ -1,1 +1,0 @@
-![hola](https://github.com/cristiansanchez79/whipped-cream/blob/main/whipped%20cream.gif)
