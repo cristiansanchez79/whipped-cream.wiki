@@ -1,1 +1,1 @@
-Es tener conseguir dinero con nuestro propio esfuerzo para así poder tener ahorros para nuestro futuro, dinero para nuevas oportunidades e implementos para este proyecto y nuestro mas proyectos a futuro, lograr ahorrar y conseguir nuestro dinero honradamente 
+Nuestra misión es lograr tener nuestro propio negocio y empatizar con nuestros clientes de manera satisfactoria, entregarles productos de calidad los cuales amen y vuelvan y nos visiten al poco tiempo para poder seguirles entregando productos placenteros para su paladar.
