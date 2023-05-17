@@ -3,6 +3,6 @@
 
 ## Bienvenidos a Whipped Cream 
 por:
-1. Ebelin Rios
-1. Angie Carolina Restrepo
-1. Cristian Dario Rojas Sanchez
+1. Ebelin Rios Diseñador y Programador
+1. Angie Carolina Restrepo Scrum Master
+1. Cristian Dario Rojas Sanchez Jefe de Plataforma
