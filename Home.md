@@ -1,5 +1,5 @@
 Bienvenidos a Whipped Cream 
-[file:///C:/Users/c6103/Downloads/whipped%20cream.gif](file:///C:/Users/c6103/Downloads/whipped%20cream.gif)
+![Home](https://github.com/cristiansanchez79/whipped-cream/blob/main/whipped%20cream.gif)
 por:
 1. Ebelin Rios
 1. Angie Carolina Restrepo
