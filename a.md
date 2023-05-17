@@ -1,1 +1,0 @@
-![xd](https://github.com/cristiansanchez79/whipped-cream)
