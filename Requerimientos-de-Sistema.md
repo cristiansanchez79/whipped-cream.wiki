@@ -1,11 +1,13 @@
 # Funcionales
 
-1. Ingresar al sistema 
-1. Registrar usuarios
-1. Mostrar productos disponibles 
-1. Mostrar información
-1. Hacer pedidos 
+RF001 Ingresar al sistema 
+RF002 Registrar usuarios
+RF003 Mostrar productos disponibles 
+RF004 Mostrar información
+RF005 Hacer pedidos 
 
 # No Funcionales 
-1. Mantener el sitio web 24/7 los 365 día del año 
-1. Ser llamativo
+RFN001 Mantener el sitio web 24/7 los 365 día del año 
+RFN002 Ser llamativo
+RFN003 Tiene logo a blanco y negro
+RFN004 Tiene logo a color 
