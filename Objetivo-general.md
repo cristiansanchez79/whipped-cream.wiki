@@ -1,2 +1,2 @@
-nuestro objetivo es que a la gente le guste nuestro productos y llegar a ser reconocidos nuestro emprendimiento con una buena opinión, buen gusto sobre nuestros postres a nivel general, que sean consumidos con gusto y confianza en su producción, no solo ser reconocidos como simples postres sino llegar a sorprender nuestros consumidores.
+Nuestro objetivo es que a la gente le guste nuestro productos y llegar a ser reconocidos nuestro emprendimiento con una buena opinión, buen gusto sobre nuestros postres a nivel general, que sean consumidos con gusto y confianza en su producción, no solo ser reconocidos como simples postres sino llegar a sorprender nuestros consumidores.
 Ser naturales y saludables para la calidad de vida y formación de los mas pequeños
