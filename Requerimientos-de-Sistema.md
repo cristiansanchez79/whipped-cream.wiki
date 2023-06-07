@@ -8,3 +8,4 @@
 
 # No Funcionales 
 1. Mantener el sitio web 24/7 los 365 día del año 
+1. Ser llamativo
