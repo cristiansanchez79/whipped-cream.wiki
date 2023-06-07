@@ -1,6 +1,6 @@
-
-![logo](https://github.com/cristiansanchez79/whipped-cream/blob/main/whipped.gif)
 ![logi](https://github.com/cristiansanchez79/whipped-cream/blob/main/whipped%20cream.gif)
+![logo](https://github.com/cristiansanchez79/whipped-cream/blob/main/whipped.gif)
+
 
 ## Bienvenidos a Whipped Cream 
 por:
