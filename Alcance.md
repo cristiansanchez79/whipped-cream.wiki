@@ -1,3 +1,5 @@
+El sistema debe permitir:
+
 1. Consultar productos
 1. Consultar usuarios
 1. Ingresar datos
