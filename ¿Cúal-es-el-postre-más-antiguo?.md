@@ -1,4 +1,4 @@
 A pesar de que los romanos hayan llegado a nuestros días como los responsables de que culminemos las comidas con la tradición de tomar postre, parece ser que el postre más antiguo que disfrutamos hoy en día tiene su origen mucho antes de este imperio.
 
 
-Y es que el origen de la tarta de queso se sitúa en el año 776 a.C., concretamente, en la Antigua Grecia. Según la historia, los atletas que acudieron a los primeros Juegos Olímpicos habrían sido los afortunados en conocer, en primicia, este exitoso postre, como parte de un menú degustación del evento. Esto hace pensar que, quizás, la tarta de queso, no surgiera como un poste
+Y es que el origen de la tarta de queso se sitúa en el año 776 a.C., concretamente, en la Antigua Grecia. Según la historia, los atletas que acudieron a los primeros Juegos Olímpicos habrían sido los afortunados en conocer, en primicia, este exitoso postre, como parte de un menú degustación del evento. Esto hace pensar que, quizás, la tarta de queso, no surgiera como un poste.
