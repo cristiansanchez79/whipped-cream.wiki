@@ -1,1 +1,1 @@
-Es seguir con nuestro emprendimiento  y llegar lo mas lejos que nos sea posible con el emprendimiento , logrando así ser reconocidos por mucha gente, que nuestros postres sean reconocidos como unos postres naturales sin tantas agregaciones ni ningún tipo de colorantes o complementos artificiales
+Que nuestros productos sean reconocidos nacional he internacionalmente, que sea importados desde empresas reconocidas  a nivel mundial y brindar la mejor calidad posible.
