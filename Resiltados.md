@@ -1,0 +1,5 @@
+A la hora del emprendimiento logramos recuperar lo invertido y obtuvimos en margen de ganancias. Fue una experiencia muy buena y a la vez diferente con una dificultad alta ya que no había estado bajo una presión demasiadamente alta  como fue el proyecto desde pensar en una idea para iniciar el emprendimiento que sea rentable y que sea posible realizar, también es una gran presión desde el momento de comenzar a escribir todo lo relacionado con el emprendimiento como era el nombre, lema, visión, etc, como también lo fue todo lo relacionado con el diseño de la pagina. Otra gran presión fue a la hora de vender nuestro producto a la gente.
+
+El trabajo en equipo fue muy bien ya que todos aportamos para que el proyecto se pudiera hace realidad
+
+[Whipped Cream](https://whipped.cristiansanch18.repl.co)
